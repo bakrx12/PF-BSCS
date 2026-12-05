@@ -13,3 +13,6 @@ PF.code-workspace
 /.vs/ProjectSettings.json
 *.sqlite
 *.ipch
+PF Practice/minesweeper.cpp
+.gitignore
+PF Practice/CALENDARISH.cpp
