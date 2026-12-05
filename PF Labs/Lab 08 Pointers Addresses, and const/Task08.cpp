@@ -37,5 +37,8 @@ int main()
 
     cout << endl << "Balance: " << *viewer;
 
+    viewer = &savings;
+    cout << "Savings (via viewer): " << *viewer << endl;
+
 
 }
