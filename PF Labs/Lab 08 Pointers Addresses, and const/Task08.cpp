@@ -1,24 +1,41 @@
 #include<iostream>
 using namespace std;
-int main() {
-    int n = 12, m = 0;
-    double d = 2.5;
-    int* p = &n;            // p should point to n
-    int* q = &m;                // q should point to m
-    *q = 4;                // store 4 in m through q
-    double* r = &d;        // r should point to d
-    int *s, *t;             // s and t should both be pointers
-    s = &n;
-    t = &m;
-    int* z = nullptr;      // z points nowhere on purpose
-    cout << *p << " " << m << " " << *r << " " << *s + *t << endl;
-    if (z != nullptr) {
-        cout << *z << endl;    // print *z only if z points somewhere,
+int main()
+{
+    int balance = 1000, savings = 5000;
+    int* const owner =  &balance;
+    int const *viewer = &balance;
+    int deposit = 0, withdrawal = 0;
+
+    cout << "Balance: " << *viewer;
+
+    cout << "\nEnter deposit: ";
+    cin >> deposit;
+
+    if (deposit < 0)
+    cout << "Deposit amount cannot be negative";
+    else
+    {
+        *owner = deposit + *owner;
+    }
+
+
+    cout << "\nBalance: " << *viewer;
+
+    cout << "\nEnter withdrawal: ";
+    cin >> withdrawal;
+    
+
+    if (withdrawal != 0)
+    {
+        *owner = *owner - withdrawal;
     }
     else
     {
-        cout << "z points nowhere";  // otherwise print: z points nowhere.
-    } 
-                          
-    return 0;
+        cout << "No changes was made to balance!" << *viewer;
+    }
+
+    cout << endl << "Balance: " << *viewer;
+
+
 }
