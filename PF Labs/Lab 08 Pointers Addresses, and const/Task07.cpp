@@ -16,4 +16,3 @@ int main()
     cout << a << " " << b << " " << *p << " " << *q << endl;
     return 0;
 }
-
