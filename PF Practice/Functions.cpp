@@ -72,8 +72,8 @@ using namespace std;
     }
 
     // Calls:
-    displayGrid(3);    // Outputs: 3x5
-    displayGrid(3, 8); // Outputs: 3x8
+    // displayGrid(3);    // Outputs: 3x5
+    // displayGrid(3, 8); // Outputs: 3x8
 
     //TO CONCLUDE:
     //If arguments are omitted during a call,
@@ -119,6 +119,7 @@ using namespace std;
     static int callCount = 0; // Retains value between function invocations
     callCount++;
     cout << "Call count: " << callCount << endl;
+    }
 
 // Arrays and Functions
 
@@ -173,7 +174,4 @@ int main() {
     int sum = addNumbers(5, 10); // Function call
     cout << "Sum: " << sum << endl;
     return 0;
-}
-
-
 }
